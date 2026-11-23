@@ -9,6 +9,28 @@ are their own paragraphs). Each repo stays under 40 MB (jsDelivr serves at most
 | Folder | Language | Title in the app | Source | Version |
 |---|---|---|---|---|
 | `nepali-bayan-maani/` | Nepali | तफ़सीर बयान मआनी अल-क़ुरआन | [QuranEnc.com](https://quranenc.com/en/browse/nepali_yaseer) `nepali_yaseer` | ? (?) |
+| `afar-hamza/` | Afar | Addaffakni maqnisiyya – Macmuud Qabdulqhaadir Camza | [QuranEnc.com](https://quranenc.com/en/browse/afar_hamza) `afar_hamza` | 1.0.1 (2024-05-22) |
+| `akan-harun-ismail/` | Akan | Translation of the meanings – Harun Ismail | [QuranEnc.com](https://quranenc.com/en/browse/asante_harun) `asante_harun` | 1.0.3 (2023-08-15) |
+| `nko-kante/` | N'Ko | ߞߘߐ ߟߎ߬ ߘߟߊߡߌ߬ߘߊ߬ߟߌ – ߝߏߘߋ߫ ߛߟߏ߬ߡߊ߯ߣߊ߫ ߞߊ߲ߕߍ߫ | [QuranEnc.com](https://quranenc.com/en/browse/ankobambara_foudi) `ankobambara_foudi` | ? (?) |
+| `nko-baba-mamadi/` | N'Ko | ߞߘߐ ߟߎ߬ ߘߟߊߡߌ߬ߘߊ߬ߟߌ – ߓߊ߬ߓߊ߫ ߡߊ߬ߡߊߘߌ߫ | [QuranEnc.com](https://quranenc.com/en/browse/ankobambara_dayyan) `ankobambara_dayyan` | 1.0.5 (2026-01-21) |
+| `bulgarian-quranenc/` | Bulgarian | Превод на значенията | [QuranEnc.com](https://quranenc.com/en/browse/bulgarian_translation) `bulgarian_translation` | ? (?) |
+| `catalan-team/` | Catalan | Traducció dels significats – Equip de llengua catalana | [QuranEnc.com](https://quranenc.com/en/browse/catalan_garcia) `catalan_garcia` | ? (?) |
+| `dagbani-ghutubo/` | Dagbani | Translation of the meanings – Muhammad Baba Ghutubo | [QuranEnc.com](https://quranenc.com/en/browse/dagbani_ghatubo) `dagbani_ghatubo` | ? (?) |
+| `dari-badakhshani/` | Dari | ترجمه معانی – محمد انور بدخشانی | [QuranEnc.com](https://quranenc.com/en/browse/dari_badkhashani) `dari_badkhashani` | ? (?) |
+| `kinyarwanda-association/` | Kinyarwanda | Ibisobanuro bya Qur'an – Umuryango w'abayisilamu mu Rwanda | [QuranEnc.com](https://quranenc.com/en/browse/kinyarwanda_assoc) `kinyarwanda_assoc` | 1.0.5 (2025-07-03) |
+| `kirundi-gahiti/` | Kirundi | Translation of the meanings – Yusuf Gahiti | [QuranEnc.com](https://quranenc.com/en/browse/ikirundi_gehiti) `ikirundi_gehiti` | 1.0.4 (2024-11-23) |
+| `lingala-balangogo/` | Lingala | Bobongoli maloba – Mohamed Balingongo | [QuranEnc.com](https://quranenc.com/en/browse/lingala_zakaria) `lingala_zakaria` | 1.0.2 (2025-07-02) |
+| `macedonian-scholars/` | Macedonian | Превод на значењата – Група на учени од Македонија | [QuranEnc.com](https://quranenc.com/en/browse/macedonian_group) `macedonian_group` | 1.0.1 (2024-12-15) |
+| `malay-basmeih/` | Malay | Terjemahan makna – Abdullah Basmeih | [QuranEnc.com](https://quranenc.com/en/browse/malay_basumayyah) `malay_basumayyah` | ? (?) |
+| `punjabi-arif-haleem/` | Punjabi | ਅਰਥਾਂ ਦਾ ਅਨੁਵਾਦ – ਆਰਿਫ਼ ਹਲੀਮ | [QuranEnc.com](https://quranenc.com/en/browse/punjabi_arif) `punjabi_arif` | 1.0.1 (2026-01-24) |
+| `romanian-islam4ro/` | Romanian | Traducerea sensurilor – Islam4ro | [QuranEnc.com](https://quranenc.com/en/browse/romanian_project) `romanian_project` | 1.0.4 (2025-05-01) |
+| `romanian-grigore/` | Romanian | Traducerea sensurilor – George Grigore | [QUL](https://qul.tarteel.ai/resources/translation/44) / Quran.com translation 44 | QUL copy |
+| `somali-yaqoub/` | Somali | Turjumida macnaha – Cabdullaahi Xasan Yacquub | [QuranEnc.com](https://quranenc.com/en/browse/somali_yacob) `somali_yacob` | 1.0.27 (2026-11-03) |
+| `somali-abduh/` | Somali | Turjumida macnaha – Maxamuud Maxamed Cabduh | [QUL](https://qul.tarteel.ai/resources/translation/46) / Quran.com translation 46 | QUL copy |
+| `yoruba-mikail/` | Yoruba | Ṣiṣe ongbifọ awọn itumọ – Abu Roheemah Mikail | [QuranEnc.com](https://quranenc.com/en/browse/yoruba_mikail) `yoruba_mikail` | 1.0.10 (2026-11-02) |
+| `hebrew-darussalam/` | Hebrew | תרגום משמעויות הקוראן – מרכז דאר אל-סלאם | [QUL](https://qul.tarteel.ai/resources/translation/233) / Quran.com translation 233 | QUL copy |
+| `luganda-adf/` | Luganda | Translation of the meanings – African Development Foundation | [QUL](https://qul.tarteel.ai/resources/translation/232) / Quran.com translation 232 | QUL copy |
+| `yao-silika/` | Yao | Translation of the meanings – Abdul Hamid Silika | [QUL](https://qul.tarteel.ai/resources/translation/798) / Quran.com translation 798 | QUL copy |
 
 ## Credit and terms
 
